@@ -62,12 +62,7 @@ Focus: Learning and documenting security research
 
 ---
 
-### `> GitHub Statistics`
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0d1117" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0d1117" />
-</p>
 
 ---
 
